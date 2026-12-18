@@ -1,4 +1,4 @@
-# simstreams <img src="branding/logo.png" align="right" height="138" alt="simstreams hex sticker: four braided random-number streams, plum and gold" />
+# simstreams <img src="https://raw.githubusercontent.com/ismayc/simstreams-python/main/branding/logo.png" align="right" height="138" alt="simstreams hex sticker: four braided random-number streams, plum and gold" />
 
 [![Tests](https://github.com/ismayc/simstreams-python/actions/workflows/test.yml/badge.svg)](https://github.com/ismayc/simstreams-python/actions/workflows/test.yml)
 
@@ -137,4 +137,4 @@ the same worker functions directly.
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+MIT. See [LICENSE](https://github.com/ismayc/simstreams-python/blob/main/LICENSE).
